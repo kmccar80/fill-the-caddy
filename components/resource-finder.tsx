@@ -3,7 +3,7 @@
 import { useRef, useState } from 'react'
 import { ArrowRight, ArrowUpRight, Compass, MapPin, Search, X } from 'lucide-react'
 import { HolidayGiving } from './holiday-giving'
-import { categories } from '@/lib/resources'
+import { categories } from '@/lib/resource-categories'
 
 export function ResourceFinder() {
   const [zip, setZip] = useState('')
@@ -64,7 +64,7 @@ export function ResourceFinder() {
             <span className="shape shape-dot" aria-hidden="true" />
             <div className="art-frame">
               <img
-                src="/tote.webp"
+                src="/images/essentials-tote.webp"
                 width="1100"
                 height="738"
                 alt="A green tote filled with toiletries beside folded towels and soap"
@@ -96,7 +96,7 @@ export function ResourceFinder() {
               onClick={() => open(index)}
             >
               <img
-                src={`/category-${index}.webp`}
+                src={category.image}
                 alt=""
                 width="85"
                 height="73"

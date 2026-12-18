@@ -1,5 +1,6 @@
 import { ResourceFinder } from '@/components/resource-finder'
-import { SiteHeader, SupportInfo } from '@/components/site-chrome'
+import { SiteHeader } from '@/components/site-header'
+import { SupportInfo } from '@/components/support-info'
 
 export default function Page() {
   return (
